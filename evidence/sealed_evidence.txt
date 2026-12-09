@@ -1,0 +1,729 @@
+# lab-03 SEALED EVIDENCE BUNDLE
+# seal_version=1
+# elf_sha256=0c911d6cac5ce4ac0dc4d20ffc65ab4bf0af6bf38c1dd915bb1730c043268f6f
+# collector_src_sha256=811931ea2d2f2f4e2d484596a8f6a1a440b2a613be50db6815d8baef6951c37d
+# collector_bin_sha256=edc2c58a3a7cad009dc26d36eee2905f17ed1eaf55bc6909f37b7bd3c08ba3fa
+# reps_per_mode=8
+# modes=normal,edge,early,default
+# generated_utc=2026-12-09T04:16:40Z
+# format: RUN <name> then raw event records, then TERM <name>|<terminal text>
+RUN normal_1
+M|mode=normal|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78846
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=361
+V|P|2|SYS|ch=1 dir=P->C op=W val=361
+V|C|1|SYS|ch=1 dir=P->C op=R val=361
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=570
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=361
+V|P|3|SYS|ch=2 dir=C->P op=R val=570
+V|C|4|SYS|ch=2 dir=C->P op=W val=570
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=570
+V|C|5|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|5|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|SYS|ch=1 dir=P->C op=W val=0
+V|C|6|SYS|ch=1 dir=P->C op=R val=0
+X|C|7|code=0|sig=0
+X|P|7|code=0|sig=0
+TERM normal_1|trial ended
+RUN normal_2
+M|mode=normal|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78850
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=728
+V|P|2|SYS|ch=1 dir=P->C op=W val=728
+V|C|1|SYS|ch=1 dir=P->C op=R val=728
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=291
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=728
+V|P|3|SYS|ch=2 dir=C->P op=R val=291
+V|C|4|SYS|ch=2 dir=C->P op=W val=291
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=291
+V|C|5|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|5|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|SYS|ch=1 dir=P->C op=W val=0
+V|C|6|SYS|ch=1 dir=P->C op=R val=0
+X|C|7|code=0|sig=0
+X|P|7|code=0|sig=0
+TERM normal_2|trial ended
+RUN normal_3
+M|mode=normal|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78854
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=965
+V|P|2|SYS|ch=1 dir=P->C op=W val=965
+V|C|1|SYS|ch=1 dir=P->C op=R val=965
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=207
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=965
+V|P|3|SYS|ch=2 dir=C->P op=R val=207
+V|C|4|SYS|ch=2 dir=C->P op=W val=207
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=207
+V|C|5|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|5|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|SYS|ch=1 dir=P->C op=W val=0
+V|C|6|SYS|ch=1 dir=P->C op=R val=0
+X|C|7|code=0|sig=0
+X|P|7|code=0|sig=0
+TERM normal_3|trial ended
+RUN normal_4
+M|mode=normal|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78858
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=733
+V|P|2|SYS|ch=1 dir=P->C op=W val=733
+V|C|1|SYS|ch=1 dir=P->C op=R val=733
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=889
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=733
+V|P|3|SYS|ch=2 dir=C->P op=R val=889
+V|C|4|SYS|ch=2 dir=C->P op=W val=889
+V|C|5|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=889
+V|P|5|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|SYS|ch=1 dir=P->C op=W val=0
+V|C|6|SYS|ch=1 dir=P->C op=R val=0
+X|C|7|code=0|sig=0
+X|P|7|code=0|sig=0
+TERM normal_4|trial ended
+RUN normal_5
+M|mode=normal|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78862
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=486
+V|P|2|SYS|ch=1 dir=P->C op=W val=486
+V|C|1|SYS|ch=1 dir=P->C op=R val=486
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=388
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=486
+V|P|3|SYS|ch=2 dir=C->P op=R val=388
+V|C|4|SYS|ch=2 dir=C->P op=W val=388
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=388
+V|C|5|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|5|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|SYS|ch=1 dir=P->C op=W val=0
+V|C|6|SYS|ch=1 dir=P->C op=R val=0
+X|C|7|code=0|sig=0
+X|P|7|code=0|sig=0
+TERM normal_5|trial ended
+RUN normal_6
+M|mode=normal|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78866
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=692
+V|P|2|SYS|ch=1 dir=P->C op=W val=692
+V|C|1|SYS|ch=1 dir=P->C op=R val=692
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=452
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=692
+V|C|4|SYS|ch=2 dir=C->P op=W val=452
+V|P|3|SYS|ch=2 dir=C->P op=R val=452
+V|C|5|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=452
+V|P|5|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|SYS|ch=1 dir=P->C op=W val=0
+V|C|6|SYS|ch=1 dir=P->C op=R val=0
+X|C|7|code=0|sig=0
+X|P|7|code=0|sig=0
+TERM normal_6|trial ended
+RUN normal_7
+M|mode=normal|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78870
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=401
+V|P|2|SYS|ch=1 dir=P->C op=W val=401
+V|C|1|SYS|ch=1 dir=P->C op=R val=401
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=406
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=401
+V|P|3|SYS|ch=2 dir=C->P op=R val=406
+V|C|4|SYS|ch=2 dir=C->P op=W val=406
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=406
+V|C|5|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|5|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|SYS|ch=1 dir=P->C op=W val=0
+V|C|6|SYS|ch=1 dir=P->C op=R val=0
+X|C|7|code=0|sig=0
+X|P|7|code=0|sig=0
+TERM normal_7|trial ended
+RUN normal_8
+M|mode=normal|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78874
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=155
+V|P|2|SYS|ch=1 dir=P->C op=W val=155
+V|C|1|SYS|ch=1 dir=P->C op=R val=155
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=676
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=155
+V|P|3|SYS|ch=2 dir=C->P op=R val=676
+V|C|4|SYS|ch=2 dir=C->P op=W val=676
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=676
+V|C|5|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|5|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|SYS|ch=1 dir=P->C op=W val=0
+V|C|6|SYS|ch=1 dir=P->C op=R val=0
+X|C|7|code=0|sig=0
+X|P|7|code=0|sig=0
+TERM normal_8|trial ended
+RUN edge_1
+M|mode=edge|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78879
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=191
+V|P|2|SYS|ch=1 dir=P->C op=W val=191
+V|C|1|SYS|ch=1 dir=P->C op=R val=191
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=191
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=191
+V|P|3|SYS|ch=2 dir=C->P op=R val=191
+V|C|4|SYS|ch=2 dir=C->P op=W val=191
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=191
+V|C|5|TAP|s=2 ph=2 id=2 ep=0 act=READ smp=191
+V|P|5|TAP|s=1 ph=2 id=1 ep=0 act=CONFIRM smp=191
+V|C|6|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|7|SYS|ch=1 dir=P->C op=W val=0
+V|C|7|SYS|ch=1 dir=P->C op=R val=0
+X|C|8|code=0|sig=0
+X|P|8|code=0|sig=0
+TERM edge_1|trial ended
+RUN edge_2
+M|mode=edge|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78883
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=423
+V|P|2|SYS|ch=1 dir=P->C op=W val=423
+V|C|1|SYS|ch=1 dir=P->C op=R val=423
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=423
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=423
+V|P|3|SYS|ch=2 dir=C->P op=R val=423
+V|C|4|SYS|ch=2 dir=C->P op=W val=423
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=423
+V|C|5|TAP|s=2 ph=2 id=2 ep=0 act=READ smp=423
+V|P|5|TAP|s=1 ph=2 id=1 ep=0 act=CONFIRM smp=423
+V|C|6|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|7|SYS|ch=1 dir=P->C op=W val=0
+V|C|7|SYS|ch=1 dir=P->C op=R val=0
+X|C|8|code=0|sig=0
+X|P|8|code=0|sig=0
+TERM edge_2|trial ended
+RUN edge_3
+M|mode=edge|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78887
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=333
+V|P|2|SYS|ch=1 dir=P->C op=W val=333
+V|C|1|SYS|ch=1 dir=P->C op=R val=333
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=333
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=333
+V|P|3|SYS|ch=2 dir=C->P op=R val=333
+V|C|4|SYS|ch=2 dir=C->P op=W val=333
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=333
+V|C|5|TAP|s=2 ph=2 id=2 ep=0 act=READ smp=333
+V|P|5|TAP|s=1 ph=2 id=1 ep=0 act=CONFIRM smp=333
+V|C|6|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|7|SYS|ch=1 dir=P->C op=W val=0
+V|C|7|SYS|ch=1 dir=P->C op=R val=0
+X|C|8|code=0|sig=0
+X|P|8|code=0|sig=0
+TERM edge_3|trial ended
+RUN edge_4
+M|mode=edge|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78891
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=987
+V|P|2|SYS|ch=1 dir=P->C op=W val=987
+V|C|1|SYS|ch=1 dir=P->C op=R val=987
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=987
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=987
+V|P|3|SYS|ch=2 dir=C->P op=R val=987
+V|C|4|SYS|ch=2 dir=C->P op=W val=987
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=987
+V|C|5|TAP|s=2 ph=2 id=2 ep=0 act=READ smp=987
+V|P|5|TAP|s=1 ph=2 id=1 ep=0 act=CONFIRM smp=987
+V|C|6|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|7|SYS|ch=1 dir=P->C op=W val=0
+V|C|7|SYS|ch=1 dir=P->C op=R val=0
+X|C|8|code=0|sig=0
+X|P|8|code=0|sig=0
+TERM edge_4|trial ended
+RUN edge_5
+M|mode=edge|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78895
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=752
+V|P|2|SYS|ch=1 dir=P->C op=W val=752
+V|C|1|SYS|ch=1 dir=P->C op=R val=752
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=752
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=752
+V|P|3|SYS|ch=2 dir=C->P op=R val=752
+V|C|4|SYS|ch=2 dir=C->P op=W val=752
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=752
+V|C|5|TAP|s=2 ph=2 id=2 ep=0 act=READ smp=752
+V|P|5|TAP|s=1 ph=2 id=1 ep=0 act=CONFIRM smp=752
+V|C|6|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|7|SYS|ch=1 dir=P->C op=W val=0
+V|C|7|SYS|ch=1 dir=P->C op=R val=0
+X|C|8|code=0|sig=0
+X|P|8|code=0|sig=0
+TERM edge_5|trial ended
+RUN edge_6
+M|mode=edge|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78899
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=353
+V|P|2|SYS|ch=1 dir=P->C op=W val=353
+V|C|1|SYS|ch=1 dir=P->C op=R val=353
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=353
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=353
+V|P|3|SYS|ch=2 dir=C->P op=R val=353
+V|C|4|SYS|ch=2 dir=C->P op=W val=353
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=353
+V|C|5|TAP|s=2 ph=2 id=2 ep=0 act=READ smp=353
+V|P|5|TAP|s=1 ph=2 id=1 ep=0 act=CONFIRM smp=353
+V|C|6|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|7|SYS|ch=1 dir=P->C op=W val=0
+V|C|7|SYS|ch=1 dir=P->C op=R val=0
+X|C|8|code=0|sig=0
+X|P|8|code=0|sig=0
+TERM edge_6|trial ended
+RUN edge_7
+M|mode=edge|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78903
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=883
+V|P|2|SYS|ch=1 dir=P->C op=W val=883
+V|C|1|SYS|ch=1 dir=P->C op=R val=883
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=883
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=883
+V|P|3|SYS|ch=2 dir=C->P op=R val=883
+V|C|4|SYS|ch=2 dir=C->P op=W val=883
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=883
+V|C|5|TAP|s=2 ph=2 id=2 ep=0 act=READ smp=883
+V|P|5|TAP|s=1 ph=2 id=1 ep=0 act=CONFIRM smp=883
+V|C|6|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|7|SYS|ch=1 dir=P->C op=W val=0
+V|C|7|SYS|ch=1 dir=P->C op=R val=0
+X|C|8|code=0|sig=0
+X|P|8|code=0|sig=0
+TERM edge_7|trial ended
+RUN edge_8
+M|mode=edge|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78907
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=155
+V|P|2|SYS|ch=1 dir=P->C op=W val=155
+V|C|1|SYS|ch=1 dir=P->C op=R val=155
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=155
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=155
+V|P|3|SYS|ch=2 dir=C->P op=R val=155
+V|C|4|SYS|ch=2 dir=C->P op=W val=155
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=155
+V|C|5|TAP|s=2 ph=2 id=2 ep=0 act=READ smp=155
+V|P|5|TAP|s=1 ph=2 id=1 ep=0 act=CONFIRM smp=155
+V|C|6|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|7|SYS|ch=1 dir=P->C op=W val=0
+V|C|7|SYS|ch=1 dir=P->C op=R val=0
+X|C|8|code=0|sig=0
+X|P|8|code=0|sig=0
+TERM edge_8|trial ended
+RUN early_1
+M|mode=early|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78912
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=920
+V|P|2|SYS|ch=1 dir=P->C op=W val=920
+V|C|1|SYS|ch=1 dir=P->C op=R val=920
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=580
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=920
+V|P|3|SYS|ch=2 dir=C->P op=R val=580
+V|C|4|SYS|ch=2 dir=C->P op=W val=580
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=580
+V|P|5|TAP|s=1 ph=2 id=1 ep=0 act=CONFIRM smp=580
+V|P|6|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|7|SYS|ch=1 dir=P->C op=W val=0
+V|C|5|SYS|ch=1 dir=P->C op=R val=0
+X|C|6|code=7|sig=0
+X|P|8|code=0|sig=0
+TERM early_1|trial ended
+RUN early_2
+M|mode=early|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78916
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=143
+V|P|2|SYS|ch=1 dir=P->C op=W val=143
+V|C|1|SYS|ch=1 dir=P->C op=R val=143
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=960
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=143
+V|P|3|SYS|ch=2 dir=C->P op=R val=960
+V|C|4|SYS|ch=2 dir=C->P op=W val=960
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=960
+V|P|5|TAP|s=1 ph=2 id=1 ep=0 act=CONFIRM smp=960
+V|P|6|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|7|SYS|ch=1 dir=P->C op=W val=0
+V|C|5|SYS|ch=1 dir=P->C op=R val=0
+X|C|6|code=7|sig=0
+X|P|8|code=0|sig=0
+TERM early_2|trial ended
+RUN early_3
+M|mode=early|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78920
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=495
+V|P|2|SYS|ch=1 dir=P->C op=W val=495
+V|C|1|SYS|ch=1 dir=P->C op=R val=495
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=617
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=495
+V|P|3|SYS|ch=2 dir=C->P op=R val=617
+V|C|4|SYS|ch=2 dir=C->P op=W val=617
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=617
+V|P|5|TAP|s=1 ph=2 id=1 ep=0 act=CONFIRM smp=617
+V|P|6|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|7|SYS|ch=1 dir=P->C op=W val=0
+V|C|5|SYS|ch=1 dir=P->C op=R val=0
+X|C|6|code=7|sig=0
+X|P|8|code=0|sig=0
+TERM early_3|trial ended
+RUN early_4
+M|mode=early|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78924
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=804
+V|P|2|SYS|ch=1 dir=P->C op=W val=804
+V|C|1|SYS|ch=1 dir=P->C op=R val=804
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=206
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=804
+V|P|3|SYS|ch=2 dir=C->P op=R val=206
+V|C|4|SYS|ch=2 dir=C->P op=W val=206
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=206
+V|P|5|TAP|s=1 ph=2 id=1 ep=0 act=CONFIRM smp=206
+V|P|6|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|7|SYS|ch=1 dir=P->C op=W val=0
+V|C|5|SYS|ch=1 dir=P->C op=R val=0
+X|C|6|code=7|sig=0
+X|P|8|code=0|sig=0
+TERM early_4|trial ended
+RUN early_5
+M|mode=early|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78928
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=293
+V|P|2|SYS|ch=1 dir=P->C op=W val=293
+V|C|1|SYS|ch=1 dir=P->C op=R val=293
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=758
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=293
+V|P|3|SYS|ch=2 dir=C->P op=R val=758
+V|C|4|SYS|ch=2 dir=C->P op=W val=758
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=758
+V|P|5|TAP|s=1 ph=2 id=1 ep=0 act=CONFIRM smp=758
+V|P|6|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|7|SYS|ch=1 dir=P->C op=W val=0
+V|C|5|SYS|ch=1 dir=P->C op=R val=0
+X|C|6|code=7|sig=0
+X|P|8|code=0|sig=0
+TERM early_5|trial ended
+RUN early_6
+M|mode=early|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78932
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=424
+V|P|2|SYS|ch=1 dir=P->C op=W val=424
+V|C|1|SYS|ch=1 dir=P->C op=R val=424
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=463
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=424
+V|P|3|SYS|ch=2 dir=C->P op=R val=463
+V|C|4|SYS|ch=2 dir=C->P op=W val=463
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=463
+V|P|5|TAP|s=1 ph=2 id=1 ep=0 act=CONFIRM smp=463
+V|P|6|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|7|SYS|ch=1 dir=P->C op=W val=0
+V|C|5|SYS|ch=1 dir=P->C op=R val=0
+X|C|6|code=7|sig=0
+X|P|8|code=0|sig=0
+TERM early_6|trial ended
+RUN early_7
+M|mode=early|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78936
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=187
+V|P|2|SYS|ch=1 dir=P->C op=W val=187
+V|C|1|SYS|ch=1 dir=P->C op=R val=187
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=887
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=187
+V|P|3|SYS|ch=2 dir=C->P op=R val=887
+V|C|4|SYS|ch=2 dir=C->P op=W val=887
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=887
+V|P|5|TAP|s=1 ph=2 id=1 ep=0 act=CONFIRM smp=887
+V|P|6|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|7|SYS|ch=1 dir=P->C op=W val=0
+V|C|5|SYS|ch=1 dir=P->C op=R val=0
+X|C|6|code=7|sig=0
+X|P|8|code=0|sig=0
+TERM early_7|trial ended
+RUN early_8
+M|mode=early|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78940
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=555
+V|P|2|SYS|ch=1 dir=P->C op=W val=555
+V|C|1|SYS|ch=1 dir=P->C op=R val=555
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=324
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=555
+V|P|3|SYS|ch=2 dir=C->P op=R val=324
+V|C|4|SYS|ch=2 dir=C->P op=W val=324
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=324
+V|P|5|TAP|s=1 ph=2 id=1 ep=0 act=CONFIRM smp=324
+V|P|6|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|7|SYS|ch=1 dir=P->C op=W val=0
+V|C|5|SYS|ch=1 dir=P->C op=R val=0
+X|C|6|code=7|sig=0
+X|P|8|code=0|sig=0
+TERM early_8|trial ended
+RUN default_1
+M|mode=(none)|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78945
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=462
+V|P|2|SYS|ch=1 dir=P->C op=W val=462
+V|C|1|SYS|ch=1 dir=P->C op=R val=462
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=520
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=462
+V|P|3|SYS|ch=2 dir=C->P op=R val=520
+V|C|4|SYS|ch=2 dir=C->P op=W val=520
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=520
+V|C|5|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|5|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|SYS|ch=1 dir=P->C op=W val=0
+V|C|6|SYS|ch=1 dir=P->C op=R val=0
+X|C|7|code=0|sig=0
+X|P|7|code=0|sig=0
+TERM default_1|trial ended
+RUN default_2
+M|mode=(none)|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78949
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=874
+V|P|2|SYS|ch=1 dir=P->C op=W val=874
+V|C|1|SYS|ch=1 dir=P->C op=R val=874
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=533
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=874
+V|P|3|SYS|ch=2 dir=C->P op=R val=533
+V|C|4|SYS|ch=2 dir=C->P op=W val=533
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=533
+V|C|5|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|5|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|SYS|ch=1 dir=P->C op=W val=0
+V|C|6|SYS|ch=1 dir=P->C op=R val=0
+X|C|7|code=0|sig=0
+X|P|7|code=0|sig=0
+TERM default_2|trial ended
+RUN default_3
+M|mode=(none)|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78953
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=181
+V|P|2|SYS|ch=1 dir=P->C op=W val=181
+V|C|1|SYS|ch=1 dir=P->C op=R val=181
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=802
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=181
+V|P|3|SYS|ch=2 dir=C->P op=R val=802
+V|C|4|SYS|ch=2 dir=C->P op=W val=802
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=802
+V|C|5|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|5|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|SYS|ch=1 dir=P->C op=W val=0
+V|C|6|SYS|ch=1 dir=P->C op=R val=0
+X|C|7|code=0|sig=0
+X|P|7|code=0|sig=0
+TERM default_3|trial ended
+RUN default_4
+M|mode=(none)|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78957
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=307
+V|P|2|SYS|ch=1 dir=P->C op=W val=307
+V|C|1|SYS|ch=1 dir=P->C op=R val=307
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=454
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=307
+V|P|3|SYS|ch=2 dir=C->P op=R val=454
+V|C|4|SYS|ch=2 dir=C->P op=W val=454
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=454
+V|C|5|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|5|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|SYS|ch=1 dir=P->C op=W val=0
+V|C|6|SYS|ch=1 dir=P->C op=R val=0
+X|C|7|code=0|sig=0
+X|P|7|code=0|sig=0
+TERM default_4|trial ended
+RUN default_5
+M|mode=(none)|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78961
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=720
+V|P|2|SYS|ch=1 dir=P->C op=W val=720
+V|C|1|SYS|ch=1 dir=P->C op=R val=720
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=689
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=720
+V|P|3|SYS|ch=2 dir=C->P op=R val=689
+V|C|4|SYS|ch=2 dir=C->P op=W val=689
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=689
+V|C|5|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|5|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|SYS|ch=1 dir=P->C op=W val=0
+V|C|6|SYS|ch=1 dir=P->C op=R val=0
+X|C|7|code=0|sig=0
+X|P|7|code=0|sig=0
+TERM default_5|trial ended
+RUN default_6
+M|mode=(none)|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78965
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=883
+V|P|2|SYS|ch=1 dir=P->C op=W val=883
+V|C|1|SYS|ch=1 dir=P->C op=R val=883
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=898
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=883
+V|P|3|SYS|ch=2 dir=C->P op=R val=898
+V|C|4|SYS|ch=2 dir=C->P op=W val=898
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=898
+V|C|5|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|5|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|SYS|ch=1 dir=P->C op=W val=0
+V|C|6|SYS|ch=1 dir=P->C op=R val=0
+X|C|7|code=0|sig=0
+X|P|7|code=0|sig=0
+TERM default_6|trial ended
+RUN default_7
+M|mode=(none)|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78969
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=460
+V|P|2|SYS|ch=1 dir=P->C op=W val=460
+V|C|1|SYS|ch=1 dir=P->C op=R val=460
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=683
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=460
+V|P|3|SYS|ch=2 dir=C->P op=R val=683
+V|C|4|SYS|ch=2 dir=C->P op=W val=683
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=683
+V|C|5|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|5|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|SYS|ch=1 dir=P->C op=W val=0
+V|C|6|SYS|ch=1 dir=P->C op=R val=0
+X|C|7|code=0|sig=0
+X|P|7|code=0|sig=0
+TERM default_7|trial ended
+RUN default_8
+M|mode=(none)|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=78973
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=980
+V|P|2|SYS|ch=1 dir=P->C op=W val=980
+V|C|1|SYS|ch=1 dir=P->C op=R val=980
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=869
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=980
+V|P|3|SYS|ch=2 dir=C->P op=R val=869
+V|C|4|SYS|ch=2 dir=C->P op=W val=869
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=869
+V|C|5|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|5|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|SYS|ch=1 dir=P->C op=W val=0
+V|C|6|SYS|ch=1 dir=P->C op=R val=0
+X|C|7|code=0|sig=0
+X|P|7|code=0|sig=0
+TERM default_8|trial ended
+# collision_runs=3
+# APPENDIX: NATURAL COLLISIONS (normal mode, a==b by chance)
+# count=3 searches=1679
+RUN collision_1
+M|mode=normal|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=80530
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=459
+V|P|2|SYS|ch=1 dir=P->C op=W val=459
+V|C|1|SYS|ch=1 dir=P->C op=R val=459
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=459
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=459
+V|P|3|SYS|ch=2 dir=C->P op=R val=459
+V|C|4|SYS|ch=2 dir=C->P op=W val=459
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=459
+V|C|5|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|5|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|SYS|ch=1 dir=P->C op=W val=0
+V|C|6|SYS|ch=1 dir=P->C op=R val=0
+X|C|7|code=0|sig=0
+X|P|7|code=0|sig=0
+TERM collision_1|trial ended
+RUN collision_2
+M|mode=normal|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=91048
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=917
+V|P|2|SYS|ch=1 dir=P->C op=W val=917
+V|C|1|SYS|ch=1 dir=P->C op=R val=917
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=917
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=917
+V|P|3|SYS|ch=2 dir=C->P op=R val=917
+V|C|4|SYS|ch=2 dir=C->P op=W val=917
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=917
+V|C|5|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|5|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|SYS|ch=1 dir=P->C op=W val=0
+V|C|6|SYS|ch=1 dir=P->C op=R val=0
+X|C|7|code=0|sig=0
+X|P|7|code=0|sig=0
+TERM collision_2|trial ended
+RUN collision_3
+M|mode=normal|orig=0xc3|pub=0x401590|cur=0x404080
+D|P|chk=1|rfd=4|wfd=5
+D|P|chk=2|rfd=6|wfd=7
+F|P|child=97586
+V|P|1|TAP|s=1 ph=0 id=1 ep=0 act=READ smp=209
+V|P|2|SYS|ch=1 dir=P->C op=W val=209
+V|C|1|SYS|ch=1 dir=P->C op=R val=209
+V|C|2|TAP|s=2 ph=0 id=1 ep=0 act=READ smp=209
+V|C|3|TAP|s=2 ph=1 id=1 ep=0 act=CONFIRM smp=209
+V|P|3|SYS|ch=2 dir=C->P op=R val=209
+V|C|4|SYS|ch=2 dir=C->P op=W val=209
+V|P|4|TAP|s=1 ph=1 id=1 ep=0 act=CONFIRM smp=209
+V|C|5|TAP|s=2 ph=5 id=0 ep=0 act=END smp=0
+V|P|5|TAP|s=1 ph=5 id=0 ep=0 act=END smp=0
+V|P|6|SYS|ch=1 dir=P->C op=W val=0
+V|C|6|SYS|ch=1 dir=P->C op=R val=0
+X|C|7|code=0|sig=0
+X|P|7|code=0|sig=0
+TERM collision_3|trial ended
+# END BUNDLE

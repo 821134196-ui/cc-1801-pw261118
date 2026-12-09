@@ -1,0 +1,282 @@
+{
+  "bundle_meta": {
+    "collector_bin_sha256": "edc2c58a3a7cad009dc26d36eee2905f17ed1eaf55bc6909f37b7bd3c08ba3fa",
+    "collector_src_sha256": "811931ea2d2f2f4e2d484596a8f6a1a440b2a613be50db6815d8baef6951c37d",
+    "elf_sha256": "0c911d6cac5ce4ac0dc4d20ffc65ab4bf0af6bf38c1dd915bb1730c043268f6f",
+    "generated_utc": "2026-12-09T04:16:40Z",
+    "modes": "normal,edge,early,default",
+    "reps_per_mode": "8",
+    "seal_version": "1"
+  },
+  "collision_appendix": {
+    "duplicate_confirmation": 0,
+    "early_end": 0,
+    "equal_readings": 3,
+    "expected": {
+      "duplicate_confirmation_none": true,
+      "early_end_none": true,
+      "equal_readings_all": true
+    },
+    "runs": 3
+  },
+  "findings": {
+    "default": {
+      "duplicate_confirmation": "0/8",
+      "early_end": "0/8",
+      "equal_readings": "0/8",
+      "verdict": [
+        "clean (no duplicate, no equal-read, no early end)"
+      ]
+    },
+    "early": {
+      "duplicate_confirmation": "8/8",
+      "early_end": "8/8",
+      "equal_readings": "0/8",
+      "verdict": [
+        "duplicate-confirmation (same logical CONFIRM re-sent)",
+        "missing END (process exits early)"
+      ]
+    },
+    "edge": {
+      "duplicate_confirmation": "8/8",
+      "early_end": "0/8",
+      "equal_readings": "8/8",
+      "verdict": [
+        "duplicate-confirmation (same logical CONFIRM re-sent)",
+        "equal-readings (cross_channel/intra_process)"
+      ]
+    },
+    "normal": {
+      "duplicate_confirmation": "0/8",
+      "early_end": "0/8",
+      "equal_readings": "0/8",
+      "verdict": [
+        "clean (no duplicate, no equal-read, no early end)"
+      ]
+    }
+  },
+  "modes": {
+    "default": {
+      "aggregate": {
+        "duplicate_confirmation": 0,
+        "early_end": 0,
+        "equal_readings": 0
+      },
+      "detail": {
+        "duplicate_confirmation": [],
+        "early_end": [],
+        "equal_readings": []
+      },
+      "exit_codes": {
+        "C": [
+          0
+        ],
+        "P": [
+          0
+        ]
+      },
+      "flags": [
+        "clean (no duplicate, no equal-read, no early end)"
+      ],
+      "representative": {
+        "C_ticks": [
+          "s=2 ph=0 id=1 ep=0 act=READ smp=520",
+          "s=2 ph=1 id=1 ep=0 act=CONFIRM smp=462",
+          "s=2 ph=5 id=0 ep=0 act=END smp=0"
+        ],
+        "P_ticks": [
+          "s=1 ph=0 id=1 ep=0 act=READ smp=462",
+          "s=1 ph=1 id=1 ep=0 act=CONFIRM smp=520",
+          "s=1 ph=5 id=0 ep=0 act=END smp=0"
+        ],
+        "run": "default_1"
+      },
+      "runs": 8,
+      "terminal_texts": [
+        "trial ended"
+      ]
+    },
+    "early": {
+      "aggregate": {
+        "duplicate_confirmation": 8,
+        "early_end": 8,
+        "equal_readings": 0
+      },
+      "detail": {
+        "duplicate_confirmation": [
+          {
+            "count": 2,
+            "local_id": 1,
+            "phases": [
+              1,
+              2
+            ],
+            "roles": [
+              "P"
+            ],
+            "same_sample": true,
+            "samples": [
+              580,
+              580
+            ],
+            "station": 1
+          }
+        ],
+        "early_end": [
+          {
+            "exit_code": 7,
+            "missing": "END",
+            "role": "C"
+          }
+        ],
+        "equal_readings": []
+      },
+      "exit_codes": {
+        "C": [
+          7
+        ],
+        "P": [
+          0
+        ]
+      },
+      "flags": [
+        "duplicate-confirmation (same logical CONFIRM re-sent)",
+        "missing END (process exits early)"
+      ],
+      "representative": {
+        "C_ticks": [
+          "s=2 ph=0 id=1 ep=0 act=READ smp=580",
+          "s=2 ph=1 id=1 ep=0 act=CONFIRM smp=920"
+        ],
+        "P_ticks": [
+          "s=1 ph=0 id=1 ep=0 act=READ smp=920",
+          "s=1 ph=1 id=1 ep=0 act=CONFIRM smp=580",
+          "s=1 ph=2 id=1 ep=0 act=CONFIRM smp=580",
+          "s=1 ph=5 id=0 ep=0 act=END smp=0"
+        ],
+        "run": "early_1"
+      },
+      "runs": 8,
+      "terminal_texts": [
+        "trial ended"
+      ]
+    },
+    "edge": {
+      "aggregate": {
+        "duplicate_confirmation": 8,
+        "early_end": 0,
+        "equal_readings": 8
+      },
+      "detail": {
+        "duplicate_confirmation": [
+          {
+            "count": 2,
+            "local_id": 1,
+            "phases": [
+              1,
+              2
+            ],
+            "roles": [
+              "P"
+            ],
+            "same_sample": true,
+            "samples": [
+              191,
+              191
+            ],
+            "station": 1
+          }
+        ],
+        "early_end": [],
+        "equal_readings": [
+          {
+            "C_sample": 191,
+            "P_sample": 191,
+            "kind": "cross_channel"
+          },
+          {
+            "kind": "intra_process",
+            "local_ids": [
+              1,
+              2
+            ],
+            "role": "C",
+            "sample": 191
+          }
+        ]
+      },
+      "exit_codes": {
+        "C": [
+          0
+        ],
+        "P": [
+          0
+        ]
+      },
+      "flags": [
+        "duplicate-confirmation (same logical CONFIRM re-sent)",
+        "equal-readings (cross_channel/intra_process)"
+      ],
+      "representative": {
+        "C_ticks": [
+          "s=2 ph=0 id=1 ep=0 act=READ smp=191",
+          "s=2 ph=1 id=1 ep=0 act=CONFIRM smp=191",
+          "s=2 ph=2 id=2 ep=0 act=READ smp=191",
+          "s=2 ph=5 id=0 ep=0 act=END smp=0"
+        ],
+        "P_ticks": [
+          "s=1 ph=0 id=1 ep=0 act=READ smp=191",
+          "s=1 ph=1 id=1 ep=0 act=CONFIRM smp=191",
+          "s=1 ph=2 id=1 ep=0 act=CONFIRM smp=191",
+          "s=1 ph=5 id=0 ep=0 act=END smp=0"
+        ],
+        "run": "edge_1"
+      },
+      "runs": 8,
+      "terminal_texts": [
+        "trial ended"
+      ]
+    },
+    "normal": {
+      "aggregate": {
+        "duplicate_confirmation": 0,
+        "early_end": 0,
+        "equal_readings": 0
+      },
+      "detail": {
+        "duplicate_confirmation": [],
+        "early_end": [],
+        "equal_readings": []
+      },
+      "exit_codes": {
+        "C": [
+          0
+        ],
+        "P": [
+          0
+        ]
+      },
+      "flags": [
+        "clean (no duplicate, no equal-read, no early end)"
+      ],
+      "representative": {
+        "C_ticks": [
+          "s=2 ph=0 id=1 ep=0 act=READ smp=570",
+          "s=2 ph=1 id=1 ep=0 act=CONFIRM smp=361",
+          "s=2 ph=5 id=0 ep=0 act=END smp=0"
+        ],
+        "P_ticks": [
+          "s=1 ph=0 id=1 ep=0 act=READ smp=361",
+          "s=1 ph=1 id=1 ep=0 act=CONFIRM smp=570",
+          "s=1 ph=5 id=0 ep=0 act=END smp=0"
+        ],
+        "run": "normal_1"
+      },
+      "runs": 8,
+      "terminal_texts": [
+        "trial ended"
+      ]
+    }
+  },
+  "terminal_summary": "trial ended"
+}
